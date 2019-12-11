@@ -21,5 +21,6 @@ object = { name: "ThingCollection",
     { name: :message, args: 1, length: 6, conditions: 1 },
     { name: :signal, args: 5, length: 10, conditions: 4 }] }
 ```
-will generate a figure 
+will generate a figure\
+
 ![](http://khramtsov.net/files/dude_test.svg)
