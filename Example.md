@@ -5,7 +5,12 @@ Gem takes a hash as input which includes information about code:
 * method length (lines of code)
 * number of conditions inside a method
 
-Based on supplied data gem renders svg file with a "dude" that has N hands (N - number of methods), each hand has Y fingers (Y - number of arguments). If method length if higher that a predermined value an arm will be longer that normal.
+Based on supplied data gem renders svg file with a "dude" that has:
+* N hands (N - number of methods)
+* each hand has Y fingers (Y - number of arguments) 
+* "muscles" (number of conditions in method)
+
+If method length is higher than a predermined value then arm will be longer than normal.
 
 ### Example
 
