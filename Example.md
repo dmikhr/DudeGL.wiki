@@ -10,7 +10,7 @@ Based on supplied data gem renders svg file with a "dude" that has N hands (N - 
 ### Example
 The following hash
 
-```object = { name: "ThingCollection",
+`object = { name: "ThingCollection",
   :methods=>
    [{ name: :initialize, args: 3, length: 2, conditions: 0 },
     { name: :all_types, args: 0, length: 6, conditions: 2 },
@@ -18,7 +18,7 @@ The following hash
     { name: :one_thing_by_type, args: 2, length: 9, conditions: 0 },
     { name: :weather_clothing, args: 4, length: 10, conditions: 0 },
     { name: :message, args: 1, length: 6, conditions: 1 },
-    { name: :signal, args: 5, length: 10, conditions: 4 }] }```
+    { name: :signal, args: 5, length: 10, conditions: 4 }] }`
 
 will generate a figure presented below:
 ![](http://khramtsov.net/files/dude_test.svg)
