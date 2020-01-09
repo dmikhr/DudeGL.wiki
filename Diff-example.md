@@ -1,0 +1,1 @@
+![](http://khramtsov.net/files/dudes_diff.svg)
